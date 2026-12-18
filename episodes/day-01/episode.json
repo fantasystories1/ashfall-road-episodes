@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 1, "title": "The Coffin",
+ "note": "Record of how Day 1 was assembled. The posted file episodes/day-01.mp4 was built by hand before this builder existed; do not rebuild or re-upload it.",
+ "segments": [
+  {"text": "The kingdom of Veyra has been burning for nine years. Nobody remembers who lit it.", "type": "still", "src": "assets/stills/burning-kingdom.png", "zoom": [1.0, 1.18], "from": [0.5, 0.62], "to": [0.5, 0.38]},
+  {"text": "In the last inn before the ash, four strangers took the same job.", "type": "still", "src": "assets/stills/inn-table-all-four.png", "zoom": [1.0, 1.15], "from": [0.5, 0.45], "to": [0.5, 0.6]},
+  {"text": "Brakka, a sellsword with a debt.", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "ss": 3.3, "crop": "450:800:0:40", "audio": false},
+  {"text": "Sister Ione, a priest who stopped praying.", "type": "still", "src": "assets/stills/ione-orrin-inn.png", "zoom": [1.55, 1.75], "from": [0.32, 0.72], "to": [0.3, 0.68]},
+  {"text": "Pell, a thief too young for this.", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "ss": 0.0, "t": 3.3, "crop": "450:800:270:440", "audio": false},
+  {"text": "And Orrin, who says nothing at all.", "type": "still", "src": "assets/stills/ione-orrin-inn.png", "zoom": [1.5, 1.75], "from": [0.64, 0.34], "to": [0.66, 0.28]},
+  {"text": "The job: carry one iron coffin down Ashfall Road to the sea. Forty days.", "type": "clip", "src": "assets/library/road-cart-from-behind.mp4"},
+  {"text": "Do not open it.", "type": "clip", "src": "assets/library/coffin-on-cart-brakka-pell.mp4", "t": 1.45, "audio": false},
+  {"text": "\"What's in it?\" Pell asked. Brakka didn't look up. \"Money,\" she said. \"That's all that's in it.\"", "type": "clip", "src": "assets/library/inn-table-all-four.mp4", "ss": 1.4},
+  {"text": "On the first night they made camp. Pell took first watch.", "type": "still", "src": "assets/stills/pell-night-watch.png", "zoom": [1.25, 1.0], "from": [0.45, 0.7], "to": [0.5, 0.5]},
+  {"text": "Near midnight, she heard it. Three knocks. From inside the coffin. Then a voice, quiet and polite: \"Is it dark out yet?\"", "type": "clip", "src": "assets/library/pell-night-watch-knocks.mp4"}
+ ]}

@@ -1,0 +1,24 @@
+{
+  "series": "Ashfall Road",
+  "next_day": 2,
+  "last_day": 40,
+  "posted": [
+    {"day": 1, "title": "The Coffin", "date": "2026-12-17", "youtube_id": "wCZ--ui0A44", "file": "episodes/day-01.mp4"}
+  ],
+  "schedule": "Monday, Wednesday, Friday; public at 12:00 America/Los_Angeles",
+  "credit_budget_per_episode": 8000,
+  "skip_if_credits_below": 9000,
+  "youtube": {"connector": "Windsor.ai for Social Media", "account": "221542", "category_id": "24", "made_for_kids": false},
+  "repo_raw_base": "https://raw.githubusercontent.com/fantasystories1/ashfall-road-episodes/main/",
+  "elevenlabs": {
+    "flow_id": "Lu5PpKQQvxKU8mq06PAL",
+    "sheet_brakka_pell": {"node_id": "lhnu5AoGtjrE3dMGk3qb", "generation_id": "4j0jYLTA7KpgMjAt27F5"},
+    "sheet_ione_orrin": {"node_id": "xdXsvrAM54Fi4mqWMFFz", "generation_id": "gLThyQocyq7GcEHFeKR6"},
+    "voice_id": "acrqYoDVmcpJemOxjC39",
+    "speech_model": "eleven_v3",
+    "image_model": "gemini-3-pro-image",
+    "video_model": "veo-3.1-lite-generate-001",
+    "video_parameters": {"duration_secs": 6, "aspect_ratio": "9:16", "resolution": "720p"},
+    "typical_costs": {"narration": 350, "still_no_reference": 609, "still_one_sheet": 913, "still_two_sheets": 1218, "animation_6s": 909}
+  }
+}
