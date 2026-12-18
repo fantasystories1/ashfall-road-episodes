@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 2, "title": "Is It Dark Yet",
+ "recap_from": "episodes/day-01.mp4",
+ "segments": [
+  {"text": "Pell did not answer the coffin. She sat awake until dawn and told no one.", "type": "still", "src": "assets/stills/pell-night-watch.png", "zoom": [1.45, 1.7], "from": [0.32, 0.68], "to": [0.3, 0.62]},
+  {"text": "By morning the ash was falling thick as snow,", "type": "clip", "src": "assets/library/road-cart-from-behind.mp4"},
+  {"text": "and the mule refused to move until Orrin", "type": "still", "src": "assets/stills/orrin-lifting-cart-mule.png", "zoom": [1.8, 1.25], "from": [0.4, 0.18], "to": [0.5, 0.5]},
+  {"text": "lifted the back of the cart himself.", "type": "clip", "src": "assets/library/orrin-lifts-cart-short.mp4", "t": 1.45},
+  {"text": "\"Does it ever make noise?\" Pell asked. \"The cargo.\"", "type": "clip", "src": "assets/library/brakka-pell-walking-side.mp4"},
+  {"text": "Brakka kept walking. \"Money doesn't talk.\" \"This money knocks,\" said Pell.", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "audio": false},
+  {"text": "Sister Ione glanced back at the coffin. Her hand found her prayer beads, then let them go.", "type": "clip", "src": "assets/library/ione-glances-back-beads.mp4"},
+  {"text": "That night Pell took first watch again. Three knocks. \"Is it dark out yet?\"", "type": "clip", "src": "assets/library/pell-night-watch-knocks.mp4"},
+  {"text": "Pell swallowed. \"Yes,\" she whispered.", "type": "clip", "src": "assets/library/pell-night-closeup-afraid.mp4"},
+  {"text": "\"Thank you,\" said the voice. \"Then please wake your friends.", "type": "still", "src": "assets/stills/coffin-firelight-closeup.png", "zoom": [1.0, 1.2], "from": [0.5, 0.55], "to": [0.5, 0.42]},
+  {"text": "Something has followed you since the inn. It is very close now.\"", "type": "still", "src": "assets/stills/watcher-in-ash-camp.png", "zoom": [2.2, 1.0], "from": [0.42, 0.42], "to": [0.5, 0.5]}
+ ]}
