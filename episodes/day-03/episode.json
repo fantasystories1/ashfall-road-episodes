@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 3, "title": "Not To Them",
+ "recap_from": "episodes/day-02.mp4",
+ "segments": [
+  {"text": "Pell shook Brakka awake. \"Something's out there.\"", "type": "clip", "src": "assets/library/pell-night-closeup-afraid.mp4", "audio": false},
+  {"text": "Brakka was on her feet before her eyes opened, sword drawn.", "type": "clip", "src": "assets/library/brakka-sword-drawn-pell-night.mp4", "ss": 0.0, "t": 3.2},
+  {"text": "Beyond the firelight, between the dead trees, stood a figure, tall and thin as a burned sapling, with pale eyes.", "type": "still", "src": "assets/stills/watcher-standing-before-camp.png", "zoom": [1.0, 1.9], "from": [0.5, 0.5], "to": [0.38, 0.3]},
+  {"text": "Orrin rose without a sound and stood before the cart.", "type": "still", "src": "assets/stills/orrin-guarding-cart-night.png", "zoom": [1.5, 1.1], "from": [0.5, 0.2], "to": [0.5, 0.45]},
+  {"text": "\"That's close enough,\" said Brakka.", "type": "clip", "src": "assets/library/brakka-sword-drawn-pell-night.mp4", "ss": 3.2, "t": 2.8, "crop": "450:800:115:60"},
+  {"text": "It took one step nearer. Then it sank to its knees in the ash and bowed its head.", "type": "clip", "src": "assets/library/watcher-kneels-bows-to-cart.mp4"},
+  {"text": "Not to them. To the coffin. Nobody moved.", "type": "still", "src": "assets/stills/coffin-firelight-closeup.png", "zoom": [1.0, 1.25], "from": [0.5, 0.55], "to": [0.5, 0.42]},
+  {"text": "When the wind turned, it was gone.", "type": "still", "src": "assets/stills/watcher-in-ash-camp.png", "zoom": [2.5, 2.2], "from": [0.3, 0.24], "to": [0.33, 0.24]},
+  {"text": "Brakka looked down at Pell. \"How did you know it was there?\"", "type": "still", "src": "assets/stills/brakka-sword-drawn-pell-night.png", "zoom": [1.5, 1.75], "from": [0.55, 0.42], "to": [0.62, 0.48]},
+  {"text": "\"I heard it walking,\" Pell lied.", "type": "still", "src": "assets/stills/pell-night-closeup.png", "zoom": [1.1, 1.3], "from": [0.5, 0.4], "to": [0.5, 0.35]},
+  {"text": "Sister Ione had not taken her eyes off the dark. \"It wasn't hunting us,\" she said. \"It was praying.\"", "type": "clip", "src": "assets/library/ione-night-staring-into-dark.mp4"}
+ ]}

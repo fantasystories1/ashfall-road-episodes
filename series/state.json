@@ -1,10 +1,11 @@
 {
   "series": "Ashfall Road",
-  "next_day": 3,
+  "next_day": 4,
   "last_day": 40,
   "posted": [
     {"day": 1, "title": "The Coffin", "date": "2026-12-17", "youtube_id": "wCZ--ui0A44", "file": "episodes/day-01.mp4"},
-    {"day": 2, "title": "Is It Dark Yet", "date": "2026-12-18", "youtube_id": "LTTdWF57ijA", "file": "episodes/day-02.mp4"}
+    {"day": 2, "title": "Is It Dark Yet", "date": "2026-12-18", "youtube_id": "LTTdWF57ijA", "file": "episodes/day-02.mp4"},
+    {"day": 3, "title": "Not To Them", "date": "2026-12-21", "youtube_id": "", "file": "episodes/day-03.mp4"}
   ],
   "schedule": "Monday, Wednesday, Friday; public at 12:00 America/Los_Angeles",
   "credit_budget_per_episode": 8000,
