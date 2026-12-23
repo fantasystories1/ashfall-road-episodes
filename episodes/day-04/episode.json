@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 4, "title": "Counting",
+ "recap_from": "episodes/day-03.mp4",
+ "segments": [
+  {"text": "At dawn, two hollows marked the ash where the thing had knelt. Between them lay a single coin, black with soot.", "type": "still", "src": "assets/stills/kneeling-hollows-coin-dawn.png", "zoom": [1.0, 1.6], "from": [0.5, 0.5], "to": [0.5, 0.58]},
+  {"text": "Pell reached for it. Brakka caught her wrist.", "type": "still", "src": "assets/stills/pell-reaches-coin-wrist-caught.png", "zoom": [1.7, 1.9], "from": [0.3, 0.72], "to": [0.33, 0.68]},
+  {"text": "\"We don't take what's left for the dead.\"", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "ss": 0.0, "t": 2.6, "crop": "450:800:0:40", "audio": false},
+  {"text": "\"You said it was money in there,\" said Pell.", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "ss": 2.6, "t": 3.0, "crop": "450:800:260:460", "audio": false},
+  {"text": "Brakka let go and said nothing. They walked on.", "type": "clip", "src": "assets/library/brakka-pell-walking-side.mp4"},
+  {"text": "Sister Ione kept to the back, counting under her breath. \"Praying?\" Brakka asked.", "type": "clip", "src": "assets/library/ione-glances-back-beads.mp4"},
+  {"text": "\"Counting,\" said Ione. \"Look at the roadside.\"", "type": "still", "src": "assets/stills/ione-road-glancing-back.png", "zoom": [1.5, 1.9], "from": [0.5, 0.32], "to": [0.5, 0.26]},
+  {"text": "Hollows in the ash, in pairs, on both sides of the road, as far as they could see. Hundreds had knelt here, waiting.", "type": "still", "src": "assets/stills/road-kneeling-hollows-both-sides.png", "zoom": [1.9, 1.0], "from": [0.4, 0.85], "to": [0.5, 0.5]},
+  {"text": "That night, three knocks.", "type": "clip", "src": "assets/library/pell-night-watch-knocks.mp4"},
+  {"text": "\"Thank you for lying for me,\" said the voice. \"That was kind. But be careful, Pell.", "type": "still", "src": "assets/stills/coffin-firelight-closeup.png", "zoom": [1.0, 1.25], "from": [0.5, 0.55], "to": [0.5, 0.42]},
+  {"text": "The priest is not asleep.\"", "type": "clip", "src": "assets/library/ione-lying-awake-eyes-open.mp4", "ss": 3.0, "t": 3.0, "crop": "450:800:20:300"}
+ ]}
