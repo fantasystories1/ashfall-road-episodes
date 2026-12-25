@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 5, "title": "Lovely Manners",
+ "recap_from": "episodes/day-04.mp4",
+ "segments": [
+  {"text": "Sister Ione said nothing at breakfast. She said nothing all morning. Pell found that worse.", "type": "still", "src": "assets/stills/ione-road-glancing-back.png", "zoom": [1.0, 1.5], "from": [0.5, 0.5], "to": [0.5, 0.3]},
+  {"text": "At noon the mule stopped to eat a signpost. Brakka pulled. Orrin pulled. The mule kept chewing.", "type": "clip", "src": "assets/library/mule-eats-signpost-brakka-pulls.mp4"},
+  {"text": "\"It's the only one of us eating well,\" said Brakka.", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "ss": 0.0, "t": 2.6, "crop": "450:800:0:40", "audio": false},
+  {"text": "Ione fell into step beside Pell. \"Who were you talking to last night?\"", "type": "still", "src": "assets/stills/ione-pell-walking-side-by-side.png", "zoom": [1.0, 1.2], "from": [0.5, 0.5], "to": [0.5, 0.4]},
+  {"text": "\"Myself,\" said Pell.", "type": "still", "src": "assets/stills/ione-pell-walking-side-by-side.png", "zoom": [2.0, 2.15], "from": [0.7, 0.42], "to": [0.7, 0.4]},
+  {"text": "\"Then you have lovely manners. You told yourself, 'You're welcome.'\"", "type": "still", "src": "assets/stills/ione-pell-walking-side-by-side.png", "zoom": [1.8, 2.1], "from": [0.34, 0.3], "to": [0.34, 0.27]},
+  {"text": "Pell's mouth went dry. \"Did you hear anyone else?\"", "type": "clip", "src": "assets/library/brakka-pell-closeup-front.mp4", "ss": 2.2, "t": 3.4, "crop": "450:800:260:460", "audio": false},
+  {"text": "\"No,\" said Ione. \"Only you. That is what frightens me.\"", "type": "still", "src": "assets/stills/ione-pell-walking-side-by-side.png", "zoom": [2.3, 2.6], "from": [0.34, 0.26], "to": [0.34, 0.25]},
+  {"text": "She looked at the coffin, then away. \"I answered a voice once, child. Only once.\"", "type": "clip", "src": "assets/library/ione-glances-back-beads.mp4"},
+  {"text": "Ahead, Brakka had stopped.", "type": "clip", "src": "assets/library/brakka-pell-walking-side.mp4", "ss": 4.0, "t": 2.0, "audio": false},
+  {"text": "In the middle of the road stood a table, laid for supper. Five places. The candles were still burning.", "type": "clip", "src": "assets/library/table-laid-for-five-in-road.mp4", "ss": 0.3}
+ ]}
