@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 6, "title": "Place Cards",
+ "recap_from": "episodes/day-05.mp4",
+ "segments": [
+  {"text": "Nobody had laid a table on Ashfall Road in nine years.", "type": "clip", "src": "assets/library/table-laid-for-five-in-road.mp4", "ss": 2.0, "crop": "450:800:135:380"},
+  {"text": "Brakka walked around it twice, hand on her sword.", "type": "still", "src": "assets/stills/brakka-circles-table-pell-behind.png", "zoom": [1.0, 1.35], "from": [0.5, 0.5], "to": [0.62, 0.5]},
+  {"text": "Bread, still warm. Wine, already poured. Five chairs.", "type": "still", "src": "assets/stills/brakka-circles-table-pell-behind.png", "zoom": [2.3, 2.0], "from": [0.24, 0.54], "to": [0.3, 0.46]},
+  {"text": "\"There are four of us,\" said Pell. \"Don't,\" said Brakka.", "type": "clip", "src": "assets/library/brakka-circles-table-pell-behind.mp4", "ss": 4.5, "t": 1.5, "crop": "360:640:300:250", "audio": false},
+  {"text": "Orrin stood staring at the fifth chair, drawn close to the cart.", "type": "still", "src": "assets/stills/orrin-fifth-chair-blank-card-cart.png", "zoom": [1.0, 1.25], "from": [0.5, 0.5], "to": [0.55, 0.42]},
+  {"text": "Sister Ione lifted a folded card from the nearest plate", "type": "still", "src": "assets/stills/ione-reaches-for-card-table.png", "zoom": [1.2, 1.7], "from": [0.5, 0.45], "to": [0.38, 0.6]},
+  {"text": "and went pale. \"It has my name on it. My name from before the robes.\"", "type": "clip", "src": "assets/library/ione-lifts-card-goes-pale.mp4", "ss": 2.75},
+  {"text": "Brakka found hers and crushed it in her fist before anyone could read it.", "type": "still", "src": "assets/stills/brakka-crushes-card-pell-reads-card-two-panels.png", "zoom": [2.1, 2.15], "from": [0.46, 0.25], "to": [0.54, 0.25]},
+  {"text": "Pell's said only: \"Eat. You are too thin.\"", "type": "still", "src": "assets/stills/brakka-crushes-card-pell-reads-card-two-panels.png", "zoom": [2.1, 2.3], "from": [0.5, 0.755], "to": [0.5, 0.75]},
+  {"text": "The fifth card was blank.", "type": "still", "src": "assets/stills/orrin-fifth-chair-blank-card-cart.png", "zoom": [2.2, 2.9], "from": [0.31, 0.6], "to": [0.31, 0.6]},
+  {"text": "Then the sun went down, and from the coffin came three knocks. \"Oh, good,\" said the voice. \"You waited.\"", "type": "still", "src": "assets/stills/coffin-firelight-closeup.png", "zoom": [1.0, 1.5], "from": [0.5, 0.5], "to": [0.6, 0.45]}
+ ]}
