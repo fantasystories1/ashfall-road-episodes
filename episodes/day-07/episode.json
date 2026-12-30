@@ -1,0 +1,15 @@
+{"series": "Ashfall Road", "day": 7, "title": "The Fifth Chair",
+ "recap_from": "episodes/day-06.mp4",
+ "segments": [
+  {"text": "Only Pell turned toward the coffin. Nobody else had heard a thing.", "type": "clip", "src": "assets/library/pell-night-watch-knocks.mp4", "ss": 0.3, "audio": false},
+  {"text": "\"Sit,\" the voice told her gently. \"It is safe. It was laid by people who want you to arrive.\"", "type": "still", "src": "assets/stills/coffin-firelight-closeup.png", "zoom": [1.45, 1.0], "from": [0.6, 0.45], "to": [0.5, 0.5]},
+  {"text": "Pell sat. Brakka stared at her. \"We are not eating a stranger's supper.\"", "type": "still", "src": "assets/stills/pell-eats-at-table-brakka-stares.png", "zoom": [1.0, 1.5], "from": [0.5, 0.5], "to": [0.62, 0.38]},
+  {"text": "Pell was already chewing. \"It says I'm too thin.\"", "type": "clip", "src": "assets/library/pell-eats-at-table-brakka-stares.mp4", "ss": 0.0, "t": 4.0, "crop": "306:544:0:470"},
+  {"text": "The mule ate a candle. Nobody died.", "type": "still", "src": "assets/stills/mule-eats-candle-at-table.png", "zoom": [1.0, 1.6], "from": [0.5, 0.5], "to": [0.72, 0.38]},
+  {"text": "So Sister Ione sat, then Brakka, last and scowling.", "type": "still", "src": "assets/stills/ione-brakka-seated-at-table.png", "zoom": [1.5, 1.7], "from": [0.35, 0.55], "to": [0.68, 0.52]},
+  {"text": "Orrin stayed standing by the fifth chair, and nobody sat in it.", "type": "still", "src": "assets/stills/orrin-fifth-chair-blank-card-cart.png", "zoom": [1.3, 1.0], "from": [0.6, 0.4], "to": [0.5, 0.5]},
+  {"text": "Later, by the fire, Brakka's crushed card slipped from her belt.", "type": "still", "src": "assets/stills/pell-snatches-card-brakka-by-fire.png", "zoom": [1.8, 1.9], "from": [0.62, 0.3], "to": [0.7, 0.55]},
+  {"text": "Pell had it in her satchel before it touched the ash.", "type": "clip", "src": "assets/library/pell-snatches-card-brakka-by-fire.mp4", "ss": 0.8},
+  {"text": "She unfolded it under her cloak. Five words.", "type": "still", "src": "assets/stills/pell-night-closeup.png", "zoom": [1.0, 1.6], "from": [0.5, 0.5], "to": [0.42, 0.6]},
+  {"text": "\"You still owe us, Brakka.\"", "type": "clip", "src": "assets/library/pell-night-closeup-afraid.mp4", "ss": 0.0, "audio": false}
+ ]}
